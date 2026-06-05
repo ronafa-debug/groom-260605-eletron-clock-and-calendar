@@ -1,0 +1,112 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[data-theme='dark'] {
+  --theme-bg: #111827;
+  --theme-surface: #1f2937;
+  --theme-text: #ffffff;
+  --theme-text-secondary: #9ca3af;
+  --theme-border: rgb(255 255 255 / 0.1);
+  --theme-hover: rgb(255 255 255 / 0.1);
+  --theme-divider: rgb(255 255 255 / 0.15);
+  --theme-clock-face: rgb(255 255 255 / 0.03);
+  --theme-clock-tick: rgb(255 255 255 / 0.25);
+  --theme-clock-hour: #ffffff;
+  --theme-clock-minute: #e5e7eb;
+  --theme-toggle-off: rgb(255 255 255 / 0.15);
+  --theme-option-inactive: rgb(255 255 255 / 0.08);
+  --theme-option-inactive-text: #9ca3af;
+  --theme-overlay: rgb(0 0 0 / 0.6);
+}
+
+[data-theme='light'] {
+  --theme-bg: #f3f4f6;
+  --theme-surface: #ffffff;
+  --theme-text: #111827;
+  --theme-text-secondary: #6b7280;
+  --theme-border: rgb(0 0 0 / 0.08);
+  --theme-hover: rgb(0 0 0 / 0.06);
+  --theme-divider: rgb(0 0 0 / 0.1);
+  --theme-clock-face: rgb(0 0 0 / 0.03);
+  --theme-clock-tick: rgb(0 0 0 / 0.2);
+  --theme-clock-hour: #111827;
+  --theme-clock-minute: #374151;
+  --theme-toggle-off: rgb(0 0 0 / 0.12);
+  --theme-option-inactive: rgb(0 0 0 / 0.06);
+  --theme-option-inactive-text: #6b7280;
+  --theme-overlay: rgb(0 0 0 / 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+  width: 100%;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  user-select: none;
+}
+
+button {
+  font: inherit;
+}
+
+.theme-bg {
+  background-color: var(--theme-bg);
+}
+
+.theme-surface {
+  background-color: var(--theme-surface);
+}
+
+.theme-text {
+  color: var(--theme-text);
+}
+
+.theme-text-secondary {
+  color: var(--theme-text-secondary);
+}
+
+.theme-border {
+  border-color: var(--theme-border);
+}
+
+.theme-hover:hover {
+  background-color: var(--theme-hover);
+}
+
+.theme-divider {
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--theme-divider),
+    transparent
+  );
+}

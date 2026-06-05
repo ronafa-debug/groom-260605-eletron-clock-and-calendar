@@ -1,0 +1,28 @@
+appId: com.cozydeskclock.app
+productName: Cozy Desk Clock
+copyright: Copyright © 2026 Cozy Desk Clock
+directories:
+  buildResources: build
+  output: release
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintcache,eslint.config.js,eslint.config.mjs}'
+  - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
+  - '!{tsconfig.json,tsconfig.app.json,tsconfig.node.json}'
+  - '!**/{.github/*,dist/*,release/*}'
+  - '!**/{README.md,.gitignore}'
+  - package.json
+  - out/**/*
+win:
+  executableName: Cozy Desk Clock
+  signAndEditExecutable: false
+  target:
+    - target: portable
+      arch:
+        - x64
+portable:
+  artifactName: ${productName}-${version}-portable.${ext}
+npmRebuild: false
